@@ -1,0 +1,84 @@
+{
+  "name": "phytovapor",
+  "version": "1.0.0",
+  "description": "Universal botanical aerosol dynamics, sensory Odor Activity Value (OAV) modeling, Dean vortex helical filtration, and processing yield economics",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "phytovapor": "./dist/cli.js",
+    "phytovapor-mcp": "./dist/mcp/server.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./fluid": {
+      "types": "./dist/fluid/index.d.ts",
+      "import": "./dist/fluid/index.js",
+      "default": "./dist/fluid/index.js"
+    },
+    "./pyrolysis": {
+      "types": "./dist/pyrolysis/index.d.ts",
+      "import": "./dist/pyrolysis/index.js",
+      "default": "./dist/pyrolysis/index.js"
+    },
+    "./sensory": {
+      "types": "./dist/sensory/index.d.ts",
+      "import": "./dist/sensory/index.js",
+      "default": "./dist/sensory/index.js"
+    },
+    "./economics": {
+      "types": "./dist/economics/index.d.ts",
+      "import": "./dist/economics/index.js",
+      "default": "./dist/economics/index.js"
+    },
+    "./mcp": {
+      "types": "./dist/mcp/index.d.ts",
+      "import": "./dist/mcp/index.js",
+      "default": "./dist/mcp/index.js"
+    }
+  },
+  "scripts": {
+    "start": "node dist/cli.js",
+    "build": "tsc",
+    "test": "node tests/runner.js",
+    "test:native": "node --test tests/*.test.js",
+    "mcp": "node dist/mcp/server.js",
+    "simulate": "node dist/cli.js simulate",
+    "oav": "node dist/cli.js oav",
+    "economics": "node dist/cli.js economics",
+    "verify": "node dist/cli.js verify"
+  },
+  "keywords": [
+    "cannabis",
+    "botanical",
+    "aerosol-dynamics",
+    "fluid-mechanics",
+    "ergun-equation",
+    "dean-vortices",
+    "fusilli-crutch",
+    "odor-activity-value",
+    "volatile-sulfur-compounds",
+    "321mbt",
+    "pyrolysis",
+    "cannabis-economics",
+    "mcp-server",
+    "model-context-protocol",
+    "bun"
+  ],
+  "author": "Christopher Ortega",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0",
+    "bun": ">=1.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/toxicwind/phytovapor.git"
+  },
+  "bugs": "https://github.com/toxicwind/phytovapor/issues",
+  "homepage": "https://github.com/toxicwind/phytovapor#readme"
+}

@@ -1,0 +1,1 @@
+{"version":3,"file":"margins.d.ts","sourceRoot":"","sources":["../../src/economics/margins.ts"],"names":[],"mappings":"AAAA;;GAEG;AAEH,OAAO,EAA0B,eAAe,EAAE,MAAM,YAAY,CAAC;AAErE,MAAM,WAAW,kBAAkB;IACjC,qBAAqB,EAAE,MAAM,CAAC;IAC9B,YAAY,EAAE,MAAM,CAAC;IACrB,MAAM,EAAE,eAAe,CAAC;CACzB;AAED,wBAAgB,+BAA+B,CAC7C,qBAAqB,GAAE,MAAa,EACpC,iBAAiB,GAAE,MAAY,GAC9B,kBAAkB,EAAE,CAkBtB"}
